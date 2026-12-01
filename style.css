@@ -1,0 +1,131 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #333;
+}
+
+header {
+    background-color: #2260d3;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 25px;
+    color: rgb(59, 58, 58);
+}
+
+/* Job Table */
+
+.job-section {
+    width: 88%;
+    margin: 35px auto;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+th {
+    background-color: #3574e7;
+    color: white;
+    padding: 10px;
+    border: 1px solid #d5d5d5;
+}
+
+td {
+    text-align: center;
+    padding: 13px;
+    border: 1px solid #d5d5d5;
+}
+
+th, td {
+    font-size: 15px;
+}
+
+tbody tr:nth-child(even) td {
+    background-color: #f7f7f7;
+}
+
+tbody tr:hover td {
+    background-color: #f3f3f3 !important;
+}
+
+/* Buttons */
+
+button {
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.edit-btn {
+    background-color: #007bff;
+    padding: 6px 10px;
+    margin-right: 5px;
+}
+
+.delete-btn {
+    background-color: red;
+    padding: 6px 10px;
+}
+
+/* Manage Jobs */
+
+.manage-section {
+    width: 70%;
+    margin: 65px auto 45px;
+}
+
+form {
+    background-color: white;
+    padding: 28px;
+    border-radius: 7px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 9px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.save-btn {
+    width: 100%;
+    background-color: #3c6fcf;
+    padding: 12px;
+    margin-top: 8px;
+    font-size: 15px;
+}
+
+.save-btn:hover {
+    background-color: #2553aa;
+}
+
+

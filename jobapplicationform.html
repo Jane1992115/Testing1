@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Job Application Portal</h1>
+    </header>
+
+    <section class="job-section">
+
+        <h2>Available Job Positions</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Job Title</th>
+                    <th>Department</th>
+                    <th>Location</th>
+                    <th>Salary</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody id="jobList">
+                <tr>
+                    <td>Web Developer</td>
+                    <td>IT</td>
+                    <td>New York</td>
+                    <td>$80,000</td>
+                    <td>
+                        <button class="edit-btn" onclick="editJob(this)">Edit</button>
+                        <button class="delete-btn" onclick="deleteJob(this)">Delete</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Graphic Designer</td>
+                    <td>Marketing</td>
+                    <td>San Francisco</td>
+                    <td>$70,000</td>
+                    <td>
+                        <button class="edit-btn" onclick="editJob(this)">Edit</button>
+                        <button class="delete-btn" onclick="deleteJob(this)">Delete</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Project Manager</td>
+                    <td>Operations</td>
+                    <td>Los Angeles</td>
+                    <td>$90,000</td>
+                    <td>
+                        <button class="edit-btn" onclick="editJob(this)">Edit</button>
+                        <button class="delete-btn" onclick="deleteJob(this)">Delete</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>HR Specialist</td>
+                    <td>Human Resources</td>
+                    <td>Chicago</td>
+                    <td>$60,000</td>
+                    <td>
+                        <button class="edit-btn" onclick="editJob(this)">Edit</button>
+                        <button class="delete-btn" onclick="deleteJob(this)">Delete</button>
+                    </td>
+                </tr>
+            </tbody>
+
+        </table>
+
+    </section>
+
+    <section class="manage-section">
+
+        <h2>Manage Jobs</h2>
+
+        <form id="jobForm">
+
+            <label for="jobTitle">Job Title:</label>
+            <input type="text" id="jobTitle" required>
+
+            <label for="department">Department:</label>
+            <input type="text" id="department" required>
+
+            <label for="location">Location:</label>
+            <input type="text" id="location" required>
+
+            <label for="salary">Salary:</label>
+            <input type="text" id="salary" required>
+
+            <button type="submit" class="save-btn">Save Job</button>
+
+        </form>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
